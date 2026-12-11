@@ -24,3 +24,13 @@ Made for Indian home gardeners and farmers by [Krisikart](https://krisikart.com/
 
 Buy live plants: [Krisikart – fruit, flower and indoor plants](https://krisikart.com/) · [Nursery Plant – plants and garden items](https://nursery-plant.com/)
 
+### 🧮 Open-source calculators
+Free, single-file calculators from [Calculator.Gallery](https://calculator.gallery/) – 80 online calculators and converters for India:
+
+| Calculator | Use online | Code |
+|---|---|---|
+| EMI Calculator | [calculator.gallery/emi-calculator](https://calculator.gallery/emi-calculator/) | [repo](https://github.com/krisikart-design/emi-calculator-india) |
+| GST Calculator | [calculator.gallery/gst-calculator](https://calculator.gallery/gst-calculator/) | [repo](https://github.com/krisikart-design/gst-calculator-india) |
+| CGPA to Percentage | [calculator.gallery/cgpa-to-percentage-calculator](https://calculator.gallery/cgpa-to-percentage-calculator/) | [repo](https://github.com/krisikart-design/cgpa-to-percentage-calculator) |
+| Age Calculator | [calculator.gallery/age-calculator](https://calculator.gallery/age-calculator/) | [repo](https://github.com/krisikart-design/age-calculator) |
+
